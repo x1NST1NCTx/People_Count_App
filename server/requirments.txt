@@ -1,0 +1,36 @@
+# Python version required
+# Python==3.10.11
+
+# OpenCV - for cameras streaming and line drawing
+opencv-python==4.11.0.86
+
+# CvZone - for showing rectangle and centre point
+cvzone==1.6.1
+
+# Ultralytics - for applying YOLO model and tracking method
+ultralytics==8.3.105
+
+# NumPy - calculating coordinates and pixels calculation
+numpy==2.1.1
+
+# PyQt5 - for front-end and cameras, server-client both side threads
+PyQt5==5.15.11
+
+# db-sqlite3 - for storing cameras credentials in database
+# NOTE: SQLite is included in Python standard library (sqlite3). No external install required.
+
+# FFMPEG - stream getting from cameras and sending frames on GPU
+# NOTE: Install manually from https://ffmpeg.org/download.html
+
+# Torch - using GPU
+# NOTE: Install manually for CUDA 11.8
+# pip install torch==2.6.0+cu118 torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+
+# Cryptography - for AES encryption and security
+cryptography>=40.0.0
+
+# RSA - for asymmetric encryption
+rsa>=4.9
+
+# Argon2 - for password hashing
+argon2-cffi>=21.3.0

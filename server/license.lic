@@ -1,0 +1,14 @@
+{
+    "license": "Cognisight Labs",
+    "company_name": "Cognisight Labs",
+    "mac_address": "CC:96:E5:04:E1:B6",
+    "max_channels": 14,
+    "issue_date": "2025-07-23",
+    "expiry_date": "2026-07-23",
+    "license_id": "LIC-XYZ",
+    "features": [
+        "basic",
+        "streaming"
+    ],
+    "signature": "GgDFGDpM6ek53NxDIEDPpdDZKrZ0ycnYUuTjtVaxntCK4+SQ37EoQ4bg06Dmysh1KYe8xIDwd7qt70Sea4gMfI85mQPu0zBv3/+SyuhrOgq7n+ocEM1nmUbfCMgmohdLaotYLsafs/xEhgcP92pCW7hDHGrGHV3I/vMEvjYYp0MosuIU+GtqEfMOGFmpyCVvoGGge7eia3vggymyAQqTFHJ+p8nLwX7ohvGLCNyWQbQhj32qp4aMgu9szP0K+SRrGRj+ljS2h16zUB+2IXmIzCma/ssR7VJIvRP3/6c4k0uKInazDCMvaAsGATdqPkU5ELnyiqTjQ4ypaIkHWWM1/Q=="
+}

@@ -1,0 +1,17 @@
+# PyQt5: Python bindings for the Qt application framework, used for creating graphical user interfaces
+PyQt5
+
+# cryptography: Provides cryptographic recipes and primitives for secure data encryption, decryption, and key handling
+cryptography
+
+# python-dateutil: Provides powerful extensions to the standard Python datetime module, including parsing and relative date calculations
+python-dateutil
+
+# reportlab: Creates PDF documents and graphics in Python, useful for generating reports and documents
+reportlab
+
+# opencv-python: OpenCV library for computer vision tasks, image processing, and video analysis
+opencv-python
+
+# numpy: Fundamental package for scientific computing with Python, handling large multi-dimensional arrays and matrices
+numpy

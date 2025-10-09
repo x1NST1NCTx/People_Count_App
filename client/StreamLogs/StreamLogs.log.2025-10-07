@@ -1,0 +1,176 @@
+2025-09-09 11:52:21,880 - INFO - [ClientReceiverThread] Connected to 172.16.2.221:8980
+2025-09-09 11:52:22,089 - INFO - Login successful. Proceeding to receive encrypted data.
+2025-09-09 11:52:22,327 - INFO - Decryption successful
+2025-09-09 11:52:22,418 - INFO - Camera 6 was added on the server.
+2025-09-09 11:52:24,115 - INFO - Connected to server at 172.16.2.221:8980, logs server 172.16.2.221:9998
+2025-09-09 11:54:58,070 - WARNING - [ClientReceiverThread] Incomplete encrypted data received.
+2025-09-09 11:54:58,071 - INFO - [ClientReceiverThread] Socket closed.
+2025-09-09 11:54:58,143 - INFO - Server stopped by client or lost connection.
+2025-09-09 11:55:08,651 - INFO - [ClientReceiverThread] Connected to 172.16.2.221:8980
+2025-09-09 11:55:08,812 - INFO - Login successful. Proceeding to receive encrypted data.
+2025-09-09 11:55:09,018 - INFO - Decryption successful
+2025-09-09 11:55:09,958 - INFO - Connected to server at 172.16.2.221:8980, logs server 172.16.2.221:9998
+2025-09-09 11:55:32,713 - WARNING - [ClientReceiverThread] Incomplete encrypted data received.
+2025-09-09 11:55:32,713 - INFO - [ClientReceiverThread] Socket closed.
+2025-09-09 11:55:32,784 - INFO - Server stopped by client or lost connection.
+2025-09-09 11:57:50,142 - INFO - [ClientReceiverThread] Connected to 172.16.2.221:8980
+2025-09-09 11:57:50,301 - INFO - Login successful. Proceeding to receive encrypted data.
+2025-09-09 11:57:50,552 - INFO - Decryption successful
+2025-09-09 11:57:51,342 - INFO - Connected to server at 172.16.2.221:8980, logs server 172.16.2.221:9998
+2025-09-09 12:06:32,711 - WARNING - [ClientReceiverThread] Incomplete encrypted data received.
+2025-09-09 12:06:32,714 - INFO - [ClientReceiverThread] Socket closed.
+2025-09-09 12:06:32,800 - INFO - Server stopped by client or lost connection.
+2025-09-09 12:06:46,296 - INFO - [ClientReceiverThread] Connected to 172.16.2.221:8980
+2025-09-09 12:06:46,480 - INFO - Login successful. Proceeding to receive encrypted data.
+2025-09-09 12:06:46,726 - INFO - Decryption successful
+2025-09-09 12:06:47,662 - INFO - Connected to server at 172.16.2.221:8980, logs server 172.16.2.221:9998
+2025-09-09 12:07:10,746 - WARNING - [ClientReceiverThread] Incomplete IV received.
+2025-09-09 12:07:10,747 - INFO - [ClientReceiverThread] Socket closed.
+2025-09-09 12:07:10,822 - INFO - Server stopped by client or lost connection.
+2025-09-09 12:07:42,273 - INFO - [ClientReceiverThread] Connected to 172.16.2.221:8980
+2025-09-09 12:07:42,444 - INFO - Login successful. Proceeding to receive encrypted data.
+2025-09-09 12:07:42,681 - INFO - Decryption successful
+2025-09-09 12:07:43,568 - INFO - Connected to server at 172.16.2.221:8980, logs server 172.16.2.221:9998
+2025-09-09 12:08:18,992 - WARNING - [ClientReceiverThread] Incomplete IV received.
+2025-09-09 12:08:18,992 - INFO - [ClientReceiverThread] Socket closed.
+2025-09-09 12:08:19,074 - INFO - Server stopped by client or lost connection.
+2025-09-09 12:08:28,528 - INFO - [ClientReceiverThread] Connected to 172.16.2.221:8980
+2025-09-09 12:08:28,676 - INFO - Login successful. Proceeding to receive encrypted data.
+2025-09-09 12:08:28,905 - INFO - Decryption successful
+2025-09-09 12:08:30,063 - INFO - Connected to server at 172.16.2.221:8980, logs server 172.16.2.221:9998
+2025-09-09 12:34:22,448 - INFO - [ClientReceiverThread] Connected to 172.16.2.221:8980
+2025-09-09 12:34:22,663 - INFO - Login successful. Proceeding to receive encrypted data.
+2025-09-09 12:34:23,184 - INFO - Decryption successful
+2025-09-09 12:34:24,672 - INFO - Connected to server at 172.16.2.221:8980, logs server 172.16.2.221:9998
+2025-09-09 12:44:20,216 - WARNING - [ClientReceiverThread] Incomplete encrypted data received.
+2025-09-09 12:44:20,224 - INFO - [ClientReceiverThread] Socket closed.
+2025-09-09 12:44:20,306 - INFO - Server stopped by client or lost connection.
+2025-09-09 12:44:33,354 - INFO - [ClientReceiverThread] Connected to 172.16.2.221:8980
+2025-09-09 12:44:33,658 - INFO - Login successful. Proceeding to receive encrypted data.
+2025-09-09 12:44:34,776 - INFO - Connected to server at 172.16.2.221:8980, logs server 172.16.2.221:9998
+2025-09-09 12:44:38,480 - INFO - Decryption successful
+2025-09-09 12:44:45,746 - WARNING - [ClientReceiverThread] Incomplete encrypted data received.
+2025-09-09 12:44:45,746 - INFO - [ClientReceiverThread] Socket closed.
+2025-09-09 12:44:45,821 - INFO - Server stopped by client or lost connection.
+2025-09-09 12:44:59,316 - INFO - [ClientReceiverThread] Connected to 172.16.2.221:8980
+2025-09-09 12:44:59,681 - INFO - Login successful. Proceeding to receive encrypted data.
+2025-09-09 12:44:59,869 - INFO - Decryption successful
+2025-09-09 12:45:00,714 - INFO - Connected to server at 172.16.2.221:8980, logs server 172.16.2.221:9998
+2025-09-09 12:46:56,659 - WARNING - [ClientReceiverThread] Incomplete encrypted data received.
+2025-09-09 12:46:56,659 - INFO - [ClientReceiverThread] Socket closed.
+2025-09-09 12:46:56,727 - INFO - Server stopped by client or lost connection.
+2025-09-09 12:47:04,309 - INFO - [ClientReceiverThread] Connected to 172.16.2.221:8980
+2025-09-09 12:47:04,479 - INFO - Login successful. Proceeding to receive encrypted data.
+2025-09-09 12:47:04,695 - INFO - Decryption successful
+2025-09-09 12:47:05,749 - INFO - Connected to server at 172.16.2.221:8980, logs server 172.16.2.221:9998
+2025-09-09 12:47:13,285 - WARNING - [ClientReceiverThread] Failed to receive IV length.
+2025-09-09 12:47:13,285 - INFO - [ClientReceiverThread] Socket closed.
+2025-09-09 12:47:13,352 - INFO - Server stopped by client or lost connection.
+2025-09-09 12:50:34,686 - INFO - [ClientReceiverThread] Connected to 172.16.2.221:8980
+2025-09-09 12:50:34,944 - INFO - Login successful. Proceeding to receive encrypted data.
+2025-09-09 12:50:35,118 - INFO - Decryption successful
+2025-09-09 12:50:45,966 - INFO - Connected to server at 172.16.2.221:8980, logs server 172.16.2.221:9998
+2025-09-09 12:51:04,888 - WARNING - [ClientReceiverThread] Incomplete encrypted data received.
+2025-09-09 12:51:04,888 - INFO - [ClientReceiverThread] Socket closed.
+2025-09-09 12:51:04,953 - INFO - Server stopped by client or lost connection.
+2025-09-09 12:54:06,926 - INFO - [ClientReceiverThread] Connected to 172.16.2.221:8980
+2025-09-09 12:54:07,191 - INFO - Login successful. Proceeding to receive encrypted data.
+2025-09-09 12:54:07,374 - INFO - Decryption successful
+2025-09-09 12:54:09,386 - INFO - Connected to server at 172.16.2.221:8980, logs server 172.16.2.221:9998
+2025-09-09 12:54:28,956 - WARNING - [ClientReceiverThread] Incomplete encrypted data received.
+2025-09-09 12:54:28,957 - INFO - [ClientReceiverThread] Socket closed.
+2025-09-09 12:54:29,023 - INFO - Server stopped by client or lost connection.
+2025-09-09 12:56:30,925 - INFO - [ClientReceiverThread] Connected to 172.16.2.221:8980
+2025-09-09 12:56:31,146 - INFO - Login successful. Proceeding to receive encrypted data.
+2025-09-09 12:56:31,369 - INFO - Decryption successful
+2025-09-09 12:56:32,065 - INFO - Connected to server at 172.16.2.221:8980, logs server 172.16.2.221:9998
+2025-09-09 12:56:49,532 - WARNING - [ClientReceiverThread] Failed to receive IV length.
+2025-09-09 12:56:49,533 - INFO - [ClientReceiverThread] Socket closed.
+2025-09-09 12:56:49,600 - INFO - Server stopped by client or lost connection.
+2025-09-09 12:57:11,026 - INFO - [ClientReceiverThread] Connected to 172.16.2.221:8980
+2025-09-09 12:57:11,297 - INFO - Login successful. Proceeding to receive encrypted data.
+2025-09-09 12:57:11,506 - INFO - Decryption successful
+2025-09-09 12:57:12,514 - INFO - Connected to server at 172.16.2.221:8980, logs server 172.16.2.221:9998
+2025-09-09 12:57:25,208 - WARNING - [ClientReceiverThread] Failed to receive IV length.
+2025-09-09 12:57:25,208 - INFO - [ClientReceiverThread] Socket closed.
+2025-09-09 12:57:25,284 - INFO - Server stopped by client or lost connection.
+2025-09-09 12:58:20,158 - INFO - [ClientReceiverThread] Connected to 172.16.2.221:8980
+2025-09-09 12:58:20,335 - INFO - Login successful. Proceeding to receive encrypted data.
+2025-09-09 12:58:20,536 - INFO - Decryption successful
+2025-09-09 12:58:21,451 - INFO - Connected to server at 172.16.2.221:8980, logs server 172.16.2.221:9998
+2025-09-09 12:58:31,089 - WARNING - [ClientReceiverThread] Incomplete encrypted data received.
+2025-09-09 12:58:31,089 - INFO - [ClientReceiverThread] Socket closed.
+2025-09-09 12:58:31,157 - INFO - Server stopped by client or lost connection.
+2025-09-09 12:59:14,494 - INFO - [ClientReceiverThread] Connected to 172.16.2.221:8980
+2025-09-09 12:59:14,837 - INFO - Login successful. Proceeding to receive encrypted data.
+2025-09-09 12:59:15,038 - INFO - Decryption successful
+2025-09-09 12:59:15,928 - INFO - Connected to server at 172.16.2.221:8980, logs server 172.16.2.221:9998
+2025-09-09 13:00:11,143 - WARNING - [ClientReceiverThread] Incomplete encrypted data received.
+2025-09-09 13:00:11,143 - INFO - [ClientReceiverThread] Socket closed.
+2025-09-09 13:00:11,206 - INFO - Server stopped by client or lost connection.
+2025-09-09 13:00:19,557 - INFO - [ClientReceiverThread] Connected to 172.16.2.221:8980
+2025-09-09 13:00:19,803 - INFO - Login successful. Proceeding to receive encrypted data.
+2025-09-09 13:00:19,984 - INFO - Decryption successful
+2025-09-09 13:00:20,812 - INFO - Connected to server at 172.16.2.221:8980, logs server 172.16.2.221:9998
+2025-09-09 13:00:43,128 - WARNING - [ClientReceiverThread] Failed to receive IV length.
+2025-09-09 13:00:43,128 - INFO - [ClientReceiverThread] Socket closed.
+2025-09-09 13:00:43,191 - INFO - Server stopped by client or lost connection.
+2025-09-09 13:00:51,107 - INFO - [ClientReceiverThread] Connected to 172.16.2.221:8980
+2025-09-09 13:00:51,369 - INFO - Login successful. Proceeding to receive encrypted data.
+2025-09-09 13:00:51,575 - INFO - Decryption successful
+2025-09-09 13:00:52,584 - INFO - Connected to server at 172.16.2.221:8980, logs server 172.16.2.221:9998
+2025-09-09 13:01:08,821 - WARNING - [ClientReceiverThread] Incomplete encrypted data received.
+2025-09-09 13:01:08,821 - INFO - [ClientReceiverThread] Socket closed.
+2025-09-09 13:01:08,887 - INFO - Server stopped by client or lost connection.
+2025-09-09 14:38:20,567 - INFO - [ClientReceiverThread] Connected to 172.16.2.221:8980
+2025-09-09 14:38:20,739 - INFO - Login successful. Proceeding to receive encrypted data.
+2025-09-09 14:38:20,983 - INFO - Decryption successful
+2025-09-09 14:38:21,720 - INFO - Connected to server at 172.16.2.221:8980, logs server 172.16.2.221:9998
+2025-09-09 15:21:03,816 - INFO - [ClientReceiverThread] Connected to 172.16.2.221:8980
+2025-09-09 15:21:03,975 - INFO - Login successful. Proceeding to receive encrypted data.
+2025-09-09 15:21:04,202 - INFO - Decryption successful
+2025-09-09 15:21:04,312 - INFO - Camera 0 was added on the server.
+2025-09-09 15:21:05,582 - INFO - Connected to server at 172.16.2.221:8980, logs server 172.16.2.221:9998
+2025-09-09 15:22:54,678 - WARNING - [ClientReceiverThread] Incomplete encrypted data received.
+2025-09-09 15:22:54,679 - INFO - [ClientReceiverThread] Socket closed.
+2025-09-09 15:22:54,722 - INFO - Server stopped by client or lost connection.
+2025-09-09 15:59:49,598 - INFO - [ClientReceiverThread] Connected to 172.16.2.221:8980
+2025-09-09 15:59:49,920 - INFO - Login successful. Proceeding to receive encrypted data.
+2025-09-09 15:59:50,267 - INFO - Decryption successful
+2025-09-09 15:59:51,899 - INFO - Connected to server at 172.16.2.221:8980, logs server 172.16.2.221:9998
+2025-09-09 16:00:20,680 - WARNING - [ClientReceiverThread] Failed to receive IV length.
+2025-09-09 16:00:20,681 - INFO - [ClientReceiverThread] Socket closed.
+2025-09-09 16:00:20,798 - INFO - Server stopped by client or lost connection.
+2025-09-09 17:25:32,703 - INFO - [ClientReceiverThread] Connected to 172.16.2.221:8980
+2025-09-09 17:25:32,974 - INFO - Login successful. Proceeding to receive encrypted data.
+2025-09-09 17:25:33,239 - INFO - Decryption successful
+2025-09-09 17:25:33,340 - INFO - Camera 7 was added on the server.
+2025-09-09 17:25:34,771 - INFO - Connected to server at 172.16.2.221:8980, logs server 172.16.2.221:9998
+2025-09-09 17:28:37,520 - WARNING - [ClientReceiverThread] Failed to receive IV length.
+2025-09-09 17:28:37,521 - INFO - [ClientReceiverThread] Socket closed.
+2025-09-09 17:28:37,595 - INFO - Server stopped by client or lost connection.
+2025-09-09 17:28:47,842 - INFO - [ClientReceiverThread] Connected to 172.16.2.221:8980
+2025-09-09 17:28:47,988 - INFO - Login successful. Proceeding to receive encrypted data.
+2025-09-09 17:28:48,254 - INFO - Decryption successful
+2025-09-09 17:28:49,604 - INFO - Connected to server at 172.16.2.221:8980, logs server 172.16.2.221:9998
+2025-09-09 17:29:36,296 - WARNING - [ClientReceiverThread] Incomplete encrypted data received.
+2025-09-09 17:29:36,296 - INFO - [ClientReceiverThread] Socket closed.
+2025-09-09 17:29:36,367 - INFO - Server stopped by client or lost connection.
+2025-09-09 17:30:58,735 - INFO - [ClientReceiverThread] Connected to 172.16.2.221:8980
+2025-09-09 17:30:58,903 - INFO - Login successful. Proceeding to receive encrypted data.
+2025-09-09 17:30:59,115 - INFO - Decryption successful
+2025-09-09 17:31:00,106 - INFO - Connected to server at 172.16.2.221:8980, logs server 172.16.2.221:9998
+2025-09-09 17:32:17,268 - WARNING - [ClientReceiverThread] Failed to receive IV length.
+2025-09-09 17:32:17,269 - INFO - [ClientReceiverThread] Socket closed.
+2025-09-09 17:32:17,359 - INFO - Server stopped by client or lost connection.
+2025-10-07 17:16:57,282 - ERROR - [ClientReceiverThread] Connection error: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-10-07 17:16:57,283 - INFO - [ClientReceiverThread] Socket closed.
+2025-10-07 17:16:57,283 - ERROR - Connection to server failed.
+2025-10-07 17:18:34,538 - INFO - [ClientReceiverThread] Connected to 172.16.2.221:8980
+2025-10-07 17:18:34,627 - INFO - Login successful. Proceeding to receive encrypted data.
+2025-10-07 17:18:34,685 - INFO - Decryption successful
+2025-10-07 17:18:34,690 - INFO - Camera 0 was added on the server.
+2025-10-07 17:18:37,135 - INFO - Connected to server at 172.16.2.221:8980, logs server 172.16.2.221:9998
+2025-10-07 17:19:49,470 - WARNING - [ClientReceiverThread] Failed to receive IV length.
+2025-10-07 17:19:49,471 - INFO - [ClientReceiverThread] Socket closed.
+2025-10-07 17:19:49,498 - INFO - Server stopped by client or lost connection.
